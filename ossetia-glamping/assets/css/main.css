@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply font-sans font-light text-bone bg-ink;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display font-normal;
+  }
+
+  img {
+    @apply block w-full;
+  }
+}
+
+@layer components {
+  .btn-copper {
+    @apply inline-block px-10 py-4 bg-copper text-ink font-sans font-medium text-sm tracking-widest uppercase
+           transition-all duration-500 hover:bg-copper-light hover:tracking-ultra;
+  }
+
+  .btn-line {
+    @apply inline-block px-10 py-4 border border-bone/25 text-bone font-sans font-medium text-sm tracking-widest uppercase
+           transition-all duration-500 hover:border-copper hover:text-copper hover:tracking-ultra;
+  }
+
+  .eyebrow {
+    @apply font-sans text-xs font-medium tracking-ultra uppercase text-copper;
+  }
+
+  .display-xl {
+    @apply font-display leading-[0.95] tracking-tight;
+    font-size: clamp(3rem, 9vw, 8.5rem);
+  }
+
+  .display-lg {
+    @apply font-display leading-[1.02];
+    font-size: clamp(2.2rem, 5.5vw, 4.8rem);
+  }
+
+  .input-dark {
+    @apply w-full bg-transparent border-b border-bone/20 py-3 px-0 font-sans text-sm font-light text-bone
+           placeholder:text-fog/60 focus:outline-none focus:border-copper transition-colors duration-300;
+  }
+
+  /* Scroll reveal: элементы с .reveal получают .is-visible через IntersectionObserver */
+  .reveal {
+    opacity: 0;
+    transform: translateY(36px);
+    transition: opacity 0.9s cubic-bezier(0.19, 1, 0.22, 1), transform 0.9s cubic-bezier(0.19, 1, 0.22, 1);
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .reveal-delay-1 { transition-delay: 0.12s; }
+  .reveal-delay-2 { transition-delay: 0.24s; }
+  .reveal-delay-3 { transition-delay: 0.36s; }
+
+  /* Горизонтальная галерея со scroll-snap */
+  .snap-gallery {
+    @apply flex gap-4 overflow-x-auto pb-6;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .snap-gallery::-webkit-scrollbar { display: none; }
+  .snap-gallery > * {
+    scroll-snap-align: center;
+    flex-shrink: 0;
+  }
+}

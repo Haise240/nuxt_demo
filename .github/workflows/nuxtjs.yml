@@ -63,6 +63,14 @@ jobs:
           npm install --no-audit --no-fund
           npm run generate
 
+      - name: Build · Высота 2400 (глэмпинг, премиум)
+        working-directory: ossetia-glamping
+        env:
+          NUXT_APP_BASE_URL: ${{ steps.base.outputs.prefix }}ossetia-glamping/
+        run: |
+          npm install --no-audit --no-fund
+          npm run generate
+
       - name: Assemble combined site
         run: |
           rm -rf _site
@@ -74,6 +82,7 @@ jobs:
           cp -r ossetia-cabins/dist _site/ossetia-cabins
           cp -r ossetia-cafe/dist   _site/ossetia-cafe
           cp -r ossetia-tours/dist  _site/ossetia-tours
+          cp -r ossetia-glamping/dist _site/ossetia-glamping
           echo "Assembled tree:" && ls -la _site
 
       - name: Upload Pages artifact
