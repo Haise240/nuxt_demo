@@ -107,8 +107,8 @@
 useHead({ title: 'Контакты — Дикий Кавказ' })
 
 const messengers = [
-  { label: 'Telegram', href: '#' },
-  { label: 'WhatsApp', href: '#' },
-  { label: 'Instagram', href: '#' },
+  { label: 'Telegram', href: null },
+  { label: 'WhatsApp', href: null },
+  { label: 'Instagram', href: null },
 ]
 </script>

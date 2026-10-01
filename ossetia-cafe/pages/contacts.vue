@@ -114,8 +114,8 @@
 useHead({ title: 'Контакты и бронь — Горный очаг · осетинская кухня' })
 
 const messengers = [
-  { label: 'Telegram', href: '#' },
-  { label: 'WhatsApp', href: '#' },
-  { label: 'ВКонтакте', href: '#' },
+  { label: 'Telegram', href: null },
+  { label: 'WhatsApp', href: null },
+  { label: 'ВКонтакте', href: null },
 ]
 </script>

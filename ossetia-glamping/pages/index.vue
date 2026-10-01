@@ -1,7 +1,7 @@
 <template>
   <div>
     <!-- ============ HERO ============ -->
-    <section class="relative h-screen min-h-[640px] overflow-hidden flex items-end">
+    <section class="relative h-[100dvh] min-h-[640px] overflow-hidden flex items-end">
       <div class="absolute inset-0">
         <img
           src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?w=1920&q=85"

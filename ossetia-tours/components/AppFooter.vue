@@ -81,8 +81,8 @@ const navLinks = [
 ]
 
 const socials = [
-  { label: 'Telegram', short: 'TG', href: '#' },
-  { label: 'Instagram', short: 'IG', href: '#' },
-  { label: 'WhatsApp', short: 'WA', href: '#' },
+  { label: 'Telegram', short: 'TG', href: null },
+  { label: 'Instagram', short: 'IG', href: null },
+  { label: 'WhatsApp', short: 'WA', href: null },
 ]
 </script>

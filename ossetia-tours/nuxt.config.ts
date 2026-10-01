@@ -9,6 +9,7 @@ export default defineNuxtConfig({
     baseURL: process.env.NUXT_APP_BASE_URL || '/ossetia-tours/',
     buildAssetsDir: '/_nuxt/',
     head: {
+      htmlAttrs: { lang: 'ru' },
       title: 'Дикий Кавказ — джип-туры и треккинг по Осетии',
       meta: [
         { charset: 'utf-8' },
@@ -24,8 +25,14 @@ export default defineNuxtConfig({
           content: 'Авторские туры по горам Северной Осетии. Малые группы, внедорожники, опытные гиды.',
         },
         { property: 'og:type', content: 'website' },
+        { property: 'og:image', content: 'https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=1200&h=630&fit=crop&q=80' },
+        { property: 'og:image:width', content: '1200' },
+        { property: 'og:image:height', content: '630' },
+        { property: 'og:locale', content: 'ru_RU' },
+        { name: 'twitter:card', content: 'summary_large_image' },
       ],
       link: [
+        { rel: 'icon', type: 'image/svg+xml', href: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%2316222E'/><path d='M5 25l7-13 4 7 3-5 8 11z' fill='%23E0863C'/></svg>" },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
         {
