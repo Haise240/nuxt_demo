@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>Маэстро · Долина Фиагдона — Демо</title>
+  <meta name="description" content="Дизайн-концепция сайта Маэстро. Иллюстрации созданы для демонстрации. Бронирование недоступно.">
+  <link rel="preload" href="hero.jpg" as="image">
+  <link rel="stylesheet" href="../preview.css">
+  <script defer src="../preview.js"></script>
+</head>
+<body class="forest">
+<main>
+  <section class="hero" id="top" aria-label="Маэстро">
+    <img class="scene" alt="" src="hero.jpg" fetchpriority="high">
+    <img class="scene second" alt="" src="detail.jpg">
+    <header>
+      <a class="brand" href="#top">
+        <svg viewBox="0 0 64 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+          <path d="M3 36h58M12 41q9-4 18 0t20 0M5 31 16 15l-5 1L21 2l9 14-5-1 5 7M22 31 38 6l16 25M32 31v-9h12v9M46 15 50 9l10 15-4-1 5 8"/>
+        </svg>Маэстро
+      </a>
+      <nav><a href="#stay">Проживание</a><a href="#leisure">Праздники</a><a href="#road">Как добраться</a></nav>
+      <button class="outline" data-book>Выбрать даты <span>↗</span></button>
+    </header>
+    <div class="intro">
+      <small>Северная Осетия &nbsp; / &nbsp; Долина Фиагдона</small>
+      <h1>Выходные<br><em>у реки</em></h1>
+      <p>Номера и коттеджи в лесу у Фиагдона.<br>Для семейных поездок и больших праздников.</p>
+      <a href="#stay" class="cta">Подобрать дом <span>↓</span></a>
+    </div>
+    <div class="rail">
+      <div class="switcher">
+        <button aria-label="Предыдущий кадр">←</button>
+        <div aria-live="polite"><b>01</b> <i></i> 02</div>
+        <button aria-label="Следующий кадр">→</button>
+      </div>
+      <a class="note" href="#demo">Демо · AI-иллюстрации</a>
+    </div>
+  </section>
+  <section class="wrap chooser" id="stay">
+    <small>Проживание</small>
+    <h2>Сколько вас будет?</h2>
+    <div class="options">
+      <button aria-pressed="true" data-size="3">До 3 гостей</button>
+      <button aria-pressed="false" data-size="6">До 6 гостей</button>
+      <button aria-pressed="false" data-size="8">До 8 гостей</button>
+      <button aria-pressed="false" data-size="11">До 11 гостей</button>
+    </div>
+    <div class="result">
+      <div aria-live="polite"><h3>Номер на троих</h3><p>Для пары или небольшой семьи. На территории есть бассейн и детская площадка.</p></div>
+      <button class="cta" data-book>Выбрать даты <span>↗</span></button>
+    </div>
+  </section>
+  <section class="wrap split" id="leisure">
+    <img src="detail.jpg" alt="Иллюстрация праздничного стола в беседке">
+    <div><small>Праздники в Маэстро</small><h2>Собраться<br>за одним столом</h2>
+    <p>Для семейного обеда — беседки с мангалом. Для свадьбы или юбилея — банкетный зал до 200 гостей. Приезжим можно подобрать коттеджи на ночь.</p>
+    <button class="cta" data-book="event">Выбрать день банкета <span>↗</span></button></div>
+  </section>
+  <section id="road" class="wrap">
+    <small>Как добраться</small><h2>Долина Фиагдона</h2>
+    <p>Ориентир — 11-й километр трассы Дзуарикау — Фиагдон. Перед поездкой уточните у администратора точку поворота к базе.</p>
+  </section>
+</main>
+<footer class="wrap" id="demo"><a href="#top">Маэстро ↑</a><p>Неофициальная демоверсия. Изображения созданы с помощью ИИ и не показывают реальный объект. Приём заявок отключён.</p></footer>
+<dialog aria-labelledby="heading">
+  <button class="close" aria-label="Закрыть">×</button>
+  <small>Маэстро · Демо</small>
+  <h2 id="heading">Выберите даты</h2>
+  <form>
+    <label><span>Заезд</span><input type="date" required></label>
+    <label>Выезд<input type="date" required></label>
+    <button class="cta">Посмотреть выбор <span>→</span></button>
+  </form>
+  <output aria-live="polite"></output>
+  <p>Это пример бронирования. Доступность не проверяется, данные никуда не отправляются.</p>
+</dialog>
+</body>
+</html>

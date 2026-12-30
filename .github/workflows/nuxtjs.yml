@@ -77,6 +77,7 @@ jobs:
           mkdir -p _site
           # Landing page at the root
           cp index.html _site/index.html
+          cp -r preview _site/preview
           touch _site/.nojekyll
           # Each demo into its own subfolder
           cp -r ossetia-cabins/dist _site/ossetia-cabins

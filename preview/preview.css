@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=Prata&display=swap');
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;--paper:#121714;--ink:#f7ede2;--accent:#edaa79;--action:#291b12;--serif:Prata,Georgia,serif;--pad:clamp(22px,6.6vw,128px);background:var(--paper);color:var(--ink);font:16px/1.6 Inter,Arial,sans-serif}
+.forest{--paper:#faf7ef;--ink:#1c3323;--accent:#f4dfae;--action:#173625;--serif:'Cormorant Garamond',Georgia,serif}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button,input{font:inherit;background:none;border:0;padding:0}
+header,nav,.brand,.rail,.switcher,.switcher div,.cta,.outline,.result,footer{display:flex;align-items:center}
+.hero{min-height:max(660px,100svh);position:relative;isolation:isolate;color:#fffaf0;display:flex;flex-direction:column;background:#18231e;padding:0 var(--pad)}
+.scene,.hero:before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.second{opacity:0;transition:opacity .7s}
+.alternate .second{opacity:1}
+.hero:before{content:'';z-index:-1;background:linear-gradient(90deg,rgba(8,17,18,.7),transparent 75%),linear-gradient(#10181380,transparent 31%,transparent 65%,#0d1816b8)}
+header,.rail,.result,footer{justify-content:space-between;gap:22px}
+header{height:94px;border-bottom:1px solid #fff4}
+.brand{font:24px var(--serif);gap:12px;letter-spacing:-.04em}
+.forest .brand{font-size:38px;font-weight:600}
+.brand svg{color:var(--accent);width:50px}
+nav{gap:3vw;font-size:14px}
+nav a:hover,.note:hover{color:var(--accent)}
+.cta,.outline{width:fit-content;gap:26px;font-size:14px;font-weight:600;line-height:1.2;padding:15px 25px;background:var(--accent);color:var(--action);transition:background .25s,color .25s}
+.outline{color:white;background:#17231b44;border:1px solid #fff9;padding:11px 20px;gap:16px}
+.cta span,.outline span{font-size:21px;font-weight:400}
+.forest :is(.cta,.outline,.options button){border-radius:40px}
+.cta:hover,.outline:hover{background:#fff;color:#161d17}
+.intro{margin:auto 0;padding:58px 0}
+small,.note{font:500 11px/1.6 Inter,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+small{display:flex;gap:15px;align-items:center;color:var(--accent)}
+small:before{content:'';width:38px;height:1px;background:currentColor}
+h1,h2,h3{font:400 clamp(70px,7.6vw,142px)/1.04 var(--serif);letter-spacing:-.045em;margin:28px 0 22px}
+em{font:italic 500 1.22em/.78 'Cormorant Garamond',Georgia,serif;color:var(--accent)}
+.forest h1{font-size:clamp(82px,9vw,162px);line-height:.87;font-weight:500}
+.forest em{font-size:1.04em}
+p{margin:0 0 29px;max-width:54ch;text-wrap:pretty}
+.intro p{font-size:clamp(15px,1.22vw,21px);margin-top:32px;text-shadow:0 1px 5px #0007}
+.rail{padding-bottom:32px}
+.switcher{gap:18px}
+.switcher button,.close{width:44px;height:44px;border:1px solid #fff8;border-radius:50%;font:22px Arial}
+.switcher button:hover{background:#fff3}
+.switcher div{gap:12px;font-size:12px;color:#fffc}
+.switcher b{color:white}
+.switcher i{width:75px;height:1px;background:linear-gradient(90deg,var(--accent) 50%,#fff5 50%)}
+.alternate i{transform:rotate(180deg)}
+.note{font-size:10px;letter-spacing:.12em}
+.wrap{margin:0 var(--pad);padding:clamp(55px,7vw,125px) 0;border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent)}
+.split{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:6vw}
+.split img{width:100%;height:100%;min-height:390px;object-fit:cover}
+h2{font-size:clamp(38px,4.2vw,80px);margin:24px 0;line-height:1.14}
+.forest h2{font-weight:600}
+h3{font-size:36px;font-weight:600;margin:0 0 12px}
+.forest :is(.wrap,dialog) small{color:#785828}
+.forest :is(.wrap,dialog) .cta,.options [aria-pressed=true]{background:var(--action);color:var(--paper)}
+.forest :is(.wrap,dialog) .cta:hover,.options button:hover{background:#426246;color:white}
+.options{display:flex;gap:10px;flex-wrap:wrap;margin:30px 0}
+.options button{border:1px solid #52665377;padding:10px 24px}
+.result{padding:4vw;background:#eeeada}
+.result p,#road p,footer p{margin:0}
+details{border-top:1px solid #fff3}
+summary{cursor:pointer;padding:20px 0;font-size:20px}
+details p{color:#d0cfc6}
+footer.wrap{padding:32px 0;font-size:13px;border:0}
+footer a{font:22px var(--serif)}
+dialog{background:var(--paper);color:var(--ink);width:min(92%,480px);padding:42px 30px 26px;border:0}
+dialog::backdrop{background:#08120fc9;backdrop-filter:blur(6px)}
+dialog h2{font-size:36px}
+.close{position:absolute;top:10px;right:10px;border:none}
+dialog p,output{margin:16px 0 0;font-size:14px}
+output:not(:empty){display:block;font-weight:600}
+input{display:block;width:100%;min-height:46px;color:inherit;border:1px solid #8889;margin:6px 0 18px;padding:8px}
+.camp input{color-scheme:dark}
+@media(max-width:900px){
+  nav{display:none}
+  .split{grid-template-columns:1fr;gap:32px}
+  .split img{min-height:0;height:auto}
+  .result,footer{flex-direction:column;align-items:start}
+  .result{padding:28px}
+}
+@media(max-width:650px){
+  header{height:75px;gap:6px}
+  .brand,.forest .brand{font-size:clamp(16px,4.5vw,22px);gap:6px}
+  .forest .brand{font-size:28px}
+  .brand svg{width:30px}
+  .outline{font-size:12px;gap:6px;padding:10px 12px;min-height:44px}
+  .outline span{display:none}
+  .hero{min-height:max(675px,100svh)}
+  .scene{object-position:77% center}
+  .second{object-position:center}
+  .hero:before{background:linear-gradient(#0c1715a6,transparent 26%,#0c17154a 39%,#0b1615e6 77%,#0b1615ed)}
+  .intro{margin:auto 0 0;padding:100px 0 40px}
+  h1,.forest h1{font-size:clamp(58px,15.8vw,88px);margin:20px 0}
+  .forest h1{font-size:17vw}
+  .intro p{font-size:14px;margin:22px 0}
+  small{font-size:10px;letter-spacing:.1em;gap:10px}
+  small:before{width:20px}
+  .rail{padding-bottom:22px;gap:8px}
+  .switcher,.switcher div{gap:8px}
+  .switcher i{width:26px}
+  .note{font-size:9px;max-width:116px;text-align:right}
+  .options{display:grid;grid-template-columns:1fr 1fr}
+  .options button{padding:10px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
