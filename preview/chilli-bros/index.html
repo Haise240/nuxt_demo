@@ -7,14 +7,14 @@
   <title>Chilli Bro’s Camp · Верхний Мизур — Демо</title>
   <meta name="description" content="Дизайн-концепция сайта Chilli Bro’s Camp. Иллюстрации созданы для демонстрации. Бронирование недоступно.">
   <link rel="preload" href="hero.jpg" as="image">
-  <link rel="stylesheet" href="../preview.css">
-  <script defer src="../preview.js"></script>
+  <link rel="stylesheet" href="../preview.css?v=2">
+  <script defer src="../preview.js?v=2"></script>
 </head>
 <body class="camp">
 <main>
   <section class="hero" id="top" aria-label="Chilli Bro’s Camp">
     <img class="scene" alt="" src="hero.jpg" fetchpriority="high">
-    <img class="scene second" alt="" src="detail.jpg">
+    <img class="scene second" alt="" src="night.jpg">
     <header>
       <a class="brand" href="#top">
         <svg viewBox="0 0 64 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
@@ -26,17 +26,16 @@
     </header>
     <div class="intro">
       <small>Северная Осетия &nbsp; / &nbsp; Верхний Мизур</small>
-      <h1>Утро над<br><em>облаками</em></h1>
-      <p>Глэмпинг на склоне в Верхнем Мизуре.<br>Кофе на террасе и горы до самого горизонта.</p>
+      <h1 aria-live="polite"><span>Утро над</span><br><em>облаками</em></h1>
+      <p>Глэмпинг на склоне в Верхнем Мизуре. Кофе на террасе и горы до самого горизонта.</p>
       <a href="#stay" class="cta">Внутри домика <span>↓</span></a>
     </div>
     <div class="rail">
-      <div class="switcher">
-        <button aria-label="Предыдущий кадр">←</button>
-        <div aria-live="polite"><b>01</b> <i></i> 02</div>
-        <button aria-label="Следующий кадр">→</button>
+      <div class="light" role="group" aria-label="Время суток">
+        <button aria-pressed="true" data-sky="day"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>Утро</button>
+        <button aria-pressed="false" data-sky="night"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3A9 9 0 1 0 21 14 9 9 0 0 1 10 3ZM18 2v6m-3-3h6"/></svg>Ночь</button>
       </div>
-      <a class="note" href="#demo">Демо · AI-иллюстрации</a>
+      <a class="note" href="#demo">Демо · Иллюстрации ИИ</a>
     </div>
   </section>
   <section class="wrap split" id="stay">

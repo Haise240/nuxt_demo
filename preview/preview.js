@@ -1,8 +1,14 @@
-const hero = document.querySelector('.hero')
-for (const arrow of document.querySelectorAll('.switcher button')) {
-  arrow.onclick = () => {
-    const second = hero.classList.toggle('alternate')
-    document.querySelector('.switcher b').textContent = second ? '02' : '01'
+const skyButtons = document.querySelectorAll('[data-sky]')
+for (const button of skyButtons) {
+  button.onclick = () => {
+    const night = button.dataset.sky === 'night'
+    for (const other of skyButtons) other.setAttribute('aria-pressed', String(other === button))
+    document.querySelector('.hero').classList.toggle('alternate', night)
+    document.querySelector('h1 span').textContent = night ? 'Ночь под' : 'Утро над'
+    document.querySelector('h1 em').textContent = night ? 'звёздами' : 'облаками'
+    document.querySelector('.intro p').textContent = night
+      ? 'Погасите свет на террасе. В тишине Верхнего Мизура над хребтом проступает Млечный Путь.'
+      : 'Глэмпинг на склоне в Верхнем Мизуре. Кофе на террасе и горы до самого горизонта.'
   }
 }
 
@@ -53,4 +59,7 @@ form.onsubmit = e => {
   const dates = end.disabled ? dateLabel.format(start.valueAsDate) :
     dateLabel.formatRange(start.valueAsDate, end.valueAsDate) + ' · Ночей: ' + (end.valueAsNumber - start.valueAsNumber) / day
   result.textContent = dates + '. Бронь не создана.'
+}
+for (const link of document.querySelectorAll('[data-pick]')) {
+  link.onclick = () => document.querySelector('[data-size="' + link.dataset.pick + '"]').click()
 }

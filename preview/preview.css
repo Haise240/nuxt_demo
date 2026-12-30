@@ -5,7 +5,7 @@ body{margin:0;--paper:#121714;--ink:#f7ede2;--accent:#edaa79;--action:#291b12;--
 .forest{--paper:#faf7ef;--ink:#1c3323;--accent:#f4dfae;--action:#173625;--serif:'Cormorant Garamond',Georgia,serif}
 a,button{color:inherit;text-decoration:none;cursor:pointer}
 button,input{font:inherit;background:none;border:0;padding:0}
-header,nav,.brand,.rail,.switcher,.switcher div,.cta,.outline,.result,footer{display:flex;align-items:center}
+header,nav,.brand,.rail,.cta,.outline,.result,footer{display:flex;align-items:center}
 .hero{min-height:max(660px,100svh);position:relative;isolation:isolate;color:#fffaf0;display:flex;flex-direction:column;background:#18231e;padding:0 var(--pad)}
 .scene,.hero:before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
 .second{opacity:0;transition:opacity .7s}
@@ -34,13 +34,7 @@ em{font:italic 500 1.22em/.78 'Cormorant Garamond',Georgia,serif;color:var(--acc
 p{margin:0 0 29px;max-width:54ch;text-wrap:pretty}
 .intro p{font-size:clamp(15px,1.22vw,21px);margin-top:32px;text-shadow:0 1px 5px #0007}
 .rail{padding-bottom:32px}
-.switcher{gap:18px}
-.switcher button,.close{width:44px;height:44px;border:1px solid #fff8;border-radius:50%;font:22px Arial}
-.switcher button:hover{background:#fff3}
-.switcher div{gap:12px;font-size:12px;color:#fffc}
-.switcher b{color:white}
-.switcher i{width:75px;height:1px;background:linear-gradient(90deg,var(--accent) 50%,#fff5 50%)}
-.alternate i{transform:rotate(180deg)}
+.close{width:44px;height:44px;border:1px solid #fff8;border-radius:50%;font:22px Arial}
 .note{font-size:10px;letter-spacing:.12em}
 .wrap{margin:0 var(--pad);padding:clamp(55px,7vw,125px) 0;border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent)}
 .split{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:6vw}
@@ -84,7 +78,7 @@ input{display:block;width:100%;min-height:46px;color:inherit;border:1px solid #8
   .outline span{display:none}
   .hero{min-height:max(675px,100svh)}
   .scene{object-position:77% center}
-  .second{object-position:center}
+
   .hero:before{background:linear-gradient(#0c1715a6,transparent 26%,#0c17154a 39%,#0b1615e6 77%,#0b1615ed)}
   .intro{margin:auto 0 0;padding:100px 0 40px}
   h1,.forest h1{font-size:clamp(58px,15.8vw,88px);margin:20px 0}
@@ -93,8 +87,6 @@ input{display:block;width:100%;min-height:46px;color:inherit;border:1px solid #8
   small{font-size:10px;letter-spacing:.1em;gap:10px}
   small:before{width:20px}
   .rail{padding-bottom:22px;gap:8px}
-  .switcher,.switcher div{gap:8px}
-  .switcher i{width:26px}
   .note{font-size:9px;max-width:116px;text-align:right}
   .options{display:grid;grid-template-columns:1fr 1fr}
   .options button{padding:10px}
@@ -102,4 +94,61 @@ input{display:block;width:100%;min-height:46px;color:inherit;border:1px solid #8
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *{transition:none!important}
+}
+/* Upper Mizur */
+.camp .intro p{max-width:42ch;min-height:3.2em}
+.camp .alternate{--accent:#c5dfff}
+.light,.light button{display:flex;align-items:center}
+.light{border:1px solid #fff6;padding:4px;background:#10212899;border-radius:32px}
+.light button{padding:10px 19px;font-size:14px;gap:9px;border-radius:24px;min-height:44px}
+.light svg{width:20px;fill:none;stroke:currentColor;stroke-width:1.5}
+.light [aria-pressed=true]{color:#102128;background:var(--accent)}
+.camp .intro h1{line-height:1.12}
+.camp #leisure{counter-reset:trail}
+.camp summary{display:flex;align-items:center;gap:22px}
+.camp summary:before{counter-increment:trail;content:'0' counter(trail);font:16px var(--serif);color:var(--accent)}
+.camp summary:after{content:'+';margin-left:auto;color:var(--accent)}
+.camp details[open] summary:after{content:'−'}
+.camp details p{margin-left:44px}
+
+/* Fiagdon */
+.estate{padding:0 var(--pad)}
+.estate header{border-color:#25453535}
+.estate .brand svg,.estate small,.estate em,.estate a:hover{color:#99512c}
+.estate .outline,.routes .cta{background:var(--ink);color:var(--paper)}
+.estate .outline:hover,.estate .cta:hover{background:#436249;color:white}
+.welcome{display:grid;grid-template-columns:46% 50%;align-items:center;gap:4%;padding:4vw 0 2vw}
+.welcome h1{font-size:clamp(72px,8.35vw,160px);margin:28px 0 36px}
+.welcome p{max-width:39ch;color:#49584b}
+.routes{display:flex;align-items:center;gap:24px;font-size:14px;flex-wrap:wrap}
+.routes a:last-child{border-bottom:1px solid #99512c99}
+.welcome figure{position:relative;margin:0}
+.welcome img{width:100%;height:clamp(440px,40vw,760px);object-fit:cover;object-position:70%;border-radius:49% 49% 4px 4px;display:block}
+.welcome figure svg{position:absolute;width:24%;left:-10%;bottom:13%;background:#a44d29;color:#fff4d8;border-radius:50%;transform:rotate(-15deg);border:4px solid var(--paper)}
+.welcome text{font:500 10px Inter,sans-serif;letter-spacing:2px;fill:currentColor}
+.welcome figcaption{text-align:right}
+.facts{display:flex;justify-content:space-around;align-items:center;gap:16px;border-block:1px solid #25453535;padding:18px 0}
+.facts a{display:flex;gap:12px;align-items:center;font-size:14px}
+.facts b{font:600 clamp(28px,3vw,60px)/1 var(--serif)}
+.banquet img{border-radius:140px 6px 6px}
+@media(max-width:900px){
+  .welcome{grid-template-columns:1fr;text-align:center;padding:35px 0 15px;gap:22px}
+  .welcome small,.routes{justify-content:center}
+  .welcome p{margin:0 auto 20px;font-size:14px}
+  .welcome h1{font-size:clamp(64px,14vw,92px);margin:15px 0 22px}
+  .welcome img{height:clamp(230px,66vw,450px);border-radius:45% 45% 4px 4px}
+  .welcome figure svg{width:clamp(76px,22%,128px);left:-4%}
+  .facts a{flex-direction:column;text-align:center;gap:6px;font-size:12px}
+  .routes{gap:16px;font-size:13px}
+  .routes .cta{gap:10px;padding:12px 16px;font-size:13px}
+  .banquet img{border-radius:70px 4px 4px}
+}
+@media(max-width:480px){
+  .light button{padding:8px 11px;font-size:12px;gap:6px}
+  .camp .intro p{min-height:4.8em}
+  .camp .intro small{color:white;text-shadow:0 1px 5px #000}
+  .camp .rail{gap:5px}
+  .camp .note{letter-spacing:.04em}
+  .camp .intro{padding-bottom:22px}
+  .camp summary{font-size:17px}
 }

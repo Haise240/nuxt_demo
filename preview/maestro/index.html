@@ -7,14 +7,12 @@
   <title>Маэстро · Долина Фиагдона — Демо</title>
   <meta name="description" content="Дизайн-концепция сайта Маэстро. Иллюстрации созданы для демонстрации. Бронирование недоступно.">
   <link rel="preload" href="hero.jpg" as="image">
-  <link rel="stylesheet" href="../preview.css">
-  <script defer src="../preview.js"></script>
+  <link rel="stylesheet" href="../preview.css?v=2">
+  <script defer src="../preview.js?v=2"></script>
 </head>
 <body class="forest">
 <main>
-  <section class="hero" id="top" aria-label="Маэстро">
-    <img class="scene" alt="" src="hero.jpg" fetchpriority="high">
-    <img class="scene second" alt="" src="detail.jpg">
+  <section class="estate" id="top" aria-label="Маэстро">
     <header>
       <a class="brand" href="#top">
         <svg viewBox="0 0 64 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
@@ -24,19 +22,33 @@
       <nav><a href="#stay">Проживание</a><a href="#leisure">Праздники</a><a href="#road">Как добраться</a></nav>
       <button class="outline" data-book>Выбрать даты <span>↗</span></button>
     </header>
-    <div class="intro">
-      <small>Северная Осетия &nbsp; / &nbsp; Долина Фиагдона</small>
-      <h1>Выходные<br><em>у реки</em></h1>
-      <p>Номера и коттеджи в лесу у Фиагдона.<br>Для семейных поездок и больших праздников.</p>
-      <a href="#stay" class="cta">Подобрать дом <span>↓</span></a>
-    </div>
-    <div class="rail">
-      <div class="switcher">
-        <button aria-label="Предыдущий кадр">←</button>
-        <div aria-live="polite"><b>01</b> <i></i> 02</div>
-        <button aria-label="Следующий кадр">→</button>
+    <div class="welcome">
+      <div>
+        <small>База отдыха · Северная Осетия</small>
+        <h1>Вместе<br><em>у Фиагдона</em></h1>
+        <p>Соберите близких на выходные в лесу. Утром — к бассейну, днём — на берег реки, вечером — за большой стол.</p>
+        <div class="routes">
+          <a class="cta" href="#stay">Подобрать дом <span>↓</span></a>
+          <a href="#leisure">Отметить праздник ↗</a>
+        </div>
       </div>
-      <a class="note" href="#demo">Демо · AI-иллюстрации</a>
+      <figure>
+        <img src="hero.jpg" fetchpriority="high" alt="Иллюстрация коттеджа в лесу у реки">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <defs><path id="ring" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs>
+          <text><textPath href="#ring" textLength="273">МАЭСТРО • ДОЛИНА ФИАГДОНА • </textPath></text>
+          <g stroke="currentColor" fill="none" stroke-width="1.7" stroke-linejoin="round">
+            <path d="M27 67 49 43l9 10 12-17 24 31M47 67l11-14 12 14M34 73q7-4 14 0t14 0 14 0 14 0M41 80q7-4 14 0t14 0 14 0"/>
+            <circle cx="39" cy="41" r="5"/>
+          </g>
+        </svg>
+        <figcaption><a class="note" href="#demo">Демо · Иллюстрация ИИ</a></figcaption>
+      </figure>
+    </div>
+    <div class="facts">
+      <a href="#stay" data-pick="3"><b>3</b> места в номере</a>
+      <a href="#stay" data-pick="6"><b>6, 8, 11</b> мест в коттеджах</a>
+      <a href="#leisure"><b>до 200</b> гостей в зале</a>
     </div>
   </section>
   <section class="wrap chooser" id="stay">
@@ -53,7 +65,7 @@
       <button class="cta" data-book>Выбрать даты <span>↗</span></button>
     </div>
   </section>
-  <section class="wrap split" id="leisure">
+  <section class="wrap split banquet" id="leisure">
     <img src="detail.jpg" alt="Иллюстрация праздничного стола в беседке">
     <div><small>Праздники в Маэстро</small><h2>Собраться<br>за одним столом</h2>
     <p>Для семейного обеда — беседки с мангалом. Для свадьбы или юбилея — банкетный зал до 200 гостей. Приезжим можно подобрать коттеджи на ночь.</p>
