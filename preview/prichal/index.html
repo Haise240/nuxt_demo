@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>Причал · Дигора — Демо</title>
+  <meta name="description" content="Неофициальная концепция сайта базы отдыха «Причал». Бронирование недоступно.">
+  <link rel="preload" href="hero.jpg" as="image">
+  <link rel="stylesheet" href="../retreats.css">
+  <script defer src="../retreats.js"></script>
+</head>
+<body class="prichal">
+<main>
+  <section class="cover" id="top">
+    <header>
+      <a class="brand" href="#top"><svg viewBox="0 0 54 38" aria-hidden="true"><path d="M8 22h39l-7 8H16l-8-8Zm17-3V2L10 19h15Zm5-14 11 14H30ZM1 34q5-4 10 0t10 0 10 0 10 0 10 0"/></svg>Причал</a>
+      <nav><a href="#plans">У пруда</a><a href="#road">Как добраться</a></nav>
+      <a class="note" href="#demo">Демо · ИИ-иллюстрация</a>
+    </header>
+    <div class="lead">
+      <div class="copy">
+        <small>Дигора · Северная Осетия</small>
+        <h1>На выходные <br>к <em>Причалу</em></h1>
+        <p>С удочкой на рассвете или всей семьёй в домик у пруда.</p>
+        <a class="action" href="#plans">Выбрать отдых <span>↓</span></a>
+      </div>
+      <img src="hero.jpg" alt="Художественная концепция базы «Причал»" fetchpriority="high">
+    </div>
+
+  </section>
+  <section id="plans" class="block">
+    <small>У пруда</small>
+    <h2>Как проведём выходные?</h2>
+    <div class="choices">
+      <article id="option-0" >
+        <small>На день</small><h3>На рыбалку</h3>
+        <p>Возьмите удочки и приезжайте к пруду. Условия ловли и оплату улова лучше уточнить до поездки.</p>
+        <button class="action" data-stay="0" data-title="На рыбалку">Выбрать день <span>↗</span></button>
+      </article>
+      <article id="option-1" >
+        <small>С ночёвкой</small><h3>В домик</h3>
+        <p>Останьтесь в семейном домике. После прогулки можно зайти в кафе или договориться о бане.</p>
+        <button class="action" data-stay="1" data-title="В домик">Выбрать даты <span>↗</span></button>
+      </article>
+      <article id="option-2" >
+        <small>В банкетный зал</small><h3>На праздник</h3>
+        <p>Выберите день для встречи большой компанией. Обсудите меню, рассадку и размещение на ночь с хозяевами.</p>
+        <button class="action" data-stay="0" data-title="На праздник">Выбрать день <span>↗</span></button>
+      </article>
+    </div>
+  </section>
+  <section id="road" class="block">
+    <small>Как добраться</small>
+    <h2>Дигора</h2>
+    <p>Окрестности Дигоры. Из Владикавказа — через Архонскую, Мичурино и Ардон в сторону Дигоры, затем по дороге на Урсдон.</p>
+  </section>
+</main>
+<footer id="demo"><a href="#top">Причал ↑</a><p>Неофициальное демо. Иллюстрация создана с помощью ИИ и не показывает реальный объект. Услуги требуют подтверждения. Заявки отключены.</p></footer>
+<dialog aria-labelledby="heading">
+  <button class="close" aria-label="Закрыть">×</button>
+  <small>Причал · Демо</small>
+  <h2 id="heading">Даты поездки</h2>
+  <p class="selection"></p>
+  <form>
+    <label><span>Заезд</span><input type="date" required></label>
+    <label>Выезд<input type="date" required></label>
+    <button class="action">Посмотреть выбор <span>→</span></button>
+  </form>
+  <output aria-live="polite"></output>
+  <p>Даты выбираются только для примера. Доступность не проверяется, данные не отправляются.</p>
+</dialog>
+</body>
+</html>

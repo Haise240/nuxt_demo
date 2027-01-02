@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>Скала · Гусара — Демо</title>
+  <meta name="description" content="Неофициальная концепция сайта базы отдыха «Скала». Бронирование недоступно.">
+  <link rel="preload" href="hero.jpg" as="image">
+  <link rel="stylesheet" href="../retreats.css">
+  <script defer src="../retreats.js"></script>
+</head>
+<body class="skala">
+<main>
+  <section class="cover" id="top">
+    <header>
+      <a class="brand" href="#top"><svg viewBox="0 0 54 38" aria-hidden="true"><path d="M1 34 21 3l7 11 6-7 19 27H1Zm11 0 9-14 8 14m-1-20 13 20"/></svg>Скала</a>
+      <nav><a href="#plans">У воды</a><a href="#road">Как добраться</a></nav>
+      <a class="note" href="#demo">Демо · ИИ-иллюстрация</a>
+    </header>
+    <div class="lead">
+      <div class="copy">
+        <small>Гусара · Северная Осетия</small>
+        <h1>СКАЛА</h1>
+        <p>Дом у озера, беседки на берегу и горячие пироги из дровяной печи.</p>
+        <a class="action" href="#plans">Что выбрать <span>↓</span></a>
+      </div>
+      <img src="hero.jpg" alt="Художественная концепция базы «Скала»" fetchpriority="high">
+    </div>
+    <nav class="strip"><a href="#option-0"><b>01</b> Дом у озера ↗</a><a href="#option-1"><b>02</b> Беседки ↗</a><a href="#option-2"><b>03</b> Форелевое озеро ↗</a><a href="#option-3"><b>04</b> Кафе и банкеты ↗</a></nav>
+  </section>
+  <section id="plans" class="block">
+    <small>У воды</small>
+    <h2>Весь дом или только вечер?</h2>
+    <div class="choices">
+      <details id="option-0" open>
+        <summary><b>01</b>Дом у озера</summary><small>С ночёвкой</small>
+        <p>Можно снять первый этаж или весь дом. Если собираетесь большой компанией, заранее уточните число спальных мест.</p>
+        <button class="action" data-stay="1" data-title="Дом у озера">Выбрать даты <span>↗</span></button>
+      </details>
+      <details id="option-1" >
+        <summary><b>02</b>Беседки</summary><small>На день</small>
+        <p>Собраться вшестером можно в открытой или тёплой беседке. Для большого праздника есть летняя площадка на 60–70 гостей.</p>
+        <button class="action" data-stay="0" data-title="Беседки">Выбрать день <span>↗</span></button>
+      </details>
+      <details id="option-2" >
+        <summary><b>03</b>Форелевое озеро</summary><small>Рыбалка</small>
+        <p>Запланируйте утро на берегу. Уточните у хозяев, когда разрешена ловля и нужны ли свои снасти.</p>
+        <button class="action" data-stay="0" data-title="Форелевое озеро">Выбрать день <span>↗</span></button>
+      </details>
+      <details id="option-3" >
+        <summary><b>04</b>Кафе и банкеты</summary><small>К столу</small>
+        <p>К обеду здесь пекут осетинские пироги на дровах. Для праздника можно заранее обсудить меню и число гостей.</p>
+        <button class="action" data-stay="0" data-title="Кафе и банкеты">Выбрать день <span>↗</span></button>
+      </details>
+    </div>
+  </section>
+  <section id="road" class="block">
+    <small>Как добраться</small>
+    <h2>Гусара</h2>
+    <p>Село Гусара, дорога в Верхний Фиагдон. Перед поездкой уточните у хозяев поворот к озеру.</p>
+  </section>
+</main>
+<footer id="demo"><a href="#top">Скала ↑</a><p>Неофициальное демо. Иллюстрация создана с помощью ИИ и не показывает реальный объект. Услуги требуют подтверждения. Заявки отключены.</p></footer>
+<dialog aria-labelledby="heading">
+  <button class="close" aria-label="Закрыть">×</button>
+  <small>Скала · Демо</small>
+  <h2 id="heading">Даты поездки</h2>
+  <p class="selection"></p>
+  <form>
+    <label><span>Заезд</span><input type="date" required></label>
+    <label>Выезд<input type="date" required></label>
+    <button class="action">Посмотреть выбор <span>→</span></button>
+  </form>
+  <output aria-live="polite"></output>
+  <p>Даты выбираются только для примера. Доступность не проверяется, данные не отправляются.</p>
+</dialog>
+</body>
+</html>

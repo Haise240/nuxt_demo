@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>Алания · Кобанское ущелье — Демо</title>
+  <meta name="description" content="Неофициальная концепция сайта базы отдыха «Алания». Бронирование недоступно.">
+  <link rel="preload" href="hero.jpg" as="image">
+  <link rel="stylesheet" href="../retreats.css">
+  <script defer src="../retreats.js"></script>
+</head>
+<body class="alania">
+<main>
+  <section class="cover" id="top">
+    <header>
+      <a class="brand" href="#top"><svg viewBox="0 0 54 38" aria-hidden="true"><path d="M27 1 43 19 27 37 11 19 27 1Zm0 8 8 10-8 10-8-10 8-10Zm-16 5-6 5 6 5m32-10 6 5-6 5M1 19h52"/></svg>Алания</a>
+      <nav><a href="#plans">Планы на день</a><a href="#road">Как добраться</a></nav>
+      <a class="note" href="#demo">Демо · ИИ-иллюстрация</a>
+    </header>
+    <div class="lead">
+      <div class="copy">
+        <small>Северная Осетия</small>
+        <h1>Тихие дни<br><em>в Алании</em></h1>
+        <p>База отдыха в Кобанском ущелье. Плавать в бассейне, греться в бане и ужинать у реки.</p>
+        <a class="action" href="#plans">Спланировать отдых <span>↓</span></a>
+      </div>
+      <figure><img src="hero.jpg" alt="Художественная концепция базы «Алания»" fetchpriority="high"><figcaption>Кобанское ущелье <svg viewBox="0 0 54 38" aria-hidden="true"><path d="M27 1 43 19 27 37 11 19 27 1Zm0 8 8 10-8 10-8-10 8-10Zm-16 5-6 5 6 5m32-10 6 5-6 5M1 19h52"/></svg></figcaption></figure>
+    </div>
+
+  </section>
+  <section id="plans" class="block">
+    <small>Планы на день</small>
+    <h2>Составьте свой день</h2>
+    <p>Отметьте, что хочется успеть за поездку.</p>
+    <div class="activities">
+      <label><input type="checkbox" value="Бассейн"><span><small>Утро</small><strong>Бассейн</strong>Начните утро у воды. Сезон работы бассейна и часы посещения уточняйте перед поездкой.</span></label>
+      <label><input type="checkbox" value="Детская площадка"><span><small>День</small><strong>Детская площадка</strong>Если едете с детьми, оставьте время на игры на площадке.</span></label>
+      <label><input type="checkbox" value="Баня"><span><small>Вечер</small><strong>Баня</strong>Баня в улучшенной категории оплачивается отдельно. Уточните свободное время у администратора.</span></label>
+      <label><input type="checkbox" value="Беседка у реки"><span><small>Ужин</small><strong>Беседка у реки</strong>На берегу есть беседки и мангалы. Спросите, что взять с собой для барбекю.</span></label>
+    </div>
+    <p id="agenda" aria-live="polite"></p>
+    <button class="action" data-stay="1" data-title="Отдых в Алании">Выбрать даты <span>↗</span></button>
+  </section>
+  <section id="road" class="block">
+    <small>Как добраться</small>
+    <h2>Кобанское ущелье</h2>
+    <p>Гизель, трасса Гизель — Кобан. Уточните точку въезда у администратора перед поездкой.</p>
+  </section>
+</main>
+<footer id="demo"><a href="#top">Алания ↑</a><p>Неофициальное демо. Иллюстрация создана с помощью ИИ и не показывает реальный объект. Услуги требуют подтверждения. Заявки отключены.</p></footer>
+<dialog aria-labelledby="heading">
+  <button class="close" aria-label="Закрыть">×</button>
+  <small>Алания · Демо</small>
+  <h2 id="heading">Даты поездки</h2>
+  <p class="selection"></p>
+  <form>
+    <label><span>Заезд</span><input type="date" required></label>
+    <label>Выезд<input type="date" required></label>
+    <button class="action">Посмотреть выбор <span>→</span></button>
+  </form>
+  <output aria-live="polite"></output>
+  <p>Даты выбираются только для примера. Доступность не проверяется, данные не отправляются.</p>
+</dialog>
+</body>
+</html>
